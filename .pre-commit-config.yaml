@@ -1,0 +1,11 @@
+# Run "pre-commit install" once to enable automatic formatting on commit.
+# yapf only reformats the files being committed, so existing code
+# converges on the style in .style.yapf without a wholesale reformat.
+# Generated protobuf modules and wordlist data are excluded: formatting
+# them would rewrite a large amount of generated code for no benefit.
+exclude: ^.*(_pb2\.py|lbry/wallet/words/.*\.py)$
+repos:
+  - repo: https://github.com/google/yapf
+    rev: v0.40.2
+    hooks:
+      - id: yapf

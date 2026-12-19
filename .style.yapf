@@ -1,0 +1,10 @@
+[style]
+based_on_style = pep8
+column_limit = 120
+indent_width = 4
+continuation_indent_width = 4
+blank_line_before_nested_class_or_def = true
+each_dict_entry_on_separate_line = false
+space_between_ending_comma_and_closing_bracket = false
+split_before_logical_operator = true
+dedent_closing_brackets = true

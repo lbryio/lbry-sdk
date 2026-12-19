@@ -48,9 +48,10 @@ setup(
         'filetype==1.0.9',
         'libtorrent==2.0.6',
     ],
-    extras_require={
+    extras_require={  # yapf: disable
         'lint': [
-            'pylint==2.13.9'
+            'pylint==2.13.9',
+            'yapf==0.40.2',
         ],
         'test': [
             'coverage',
